@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PT Bumi Jawa Indonesia</title>
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .video-bg { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; }
+    .overlay { background-color: rgba(0,0,0,0.5); position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+  </style>
+</head>
+<body class="font-sans text-gray-800">
+
+  <!-- Hero Section -->
+  <section class="relative h-screen flex items-center justify-center text-white text-center">
+    <video autoplay muted loop playsinline class="video-bg">
+      <source src="video/hero.mp4" type="video/mp4">
+    </video>
+    <div class="overlay"></div>
+    <div class="z-10 max-w-2xl" data-aos="fade-up">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">PT Bumi Jawa Indonesia</h1>
+<h2 class="text-4xl md:text-2.5xl font-bold mb-3">Premium Indonesian Spices, Cacao & Coffee for the World</h2>
+      <p class="mb-6 text-lg">We deliver the finest cinnamon, pepper, nutmeg, and specialty coffee beans directly from Indonesian farms to global markets.</p>
+      <a href="#contact" class="bg-green-600 px-6 py-3 rounded-lg shadow hover:bg-green-700 transition">Request a Quote</a>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="py-16 px-8 max-w-6xl mx-auto" data-aos="fade-up">
+    <h2 class="text-3xl font-bold mb-6 text-center">About Us</h2>
+    <p class="text-center mb-8">PT Bumi Jawa Indonesia is a trusted Indonesian exporter committed to delivering premium spices and coffee to the global market. With years of experience, we partner directly with farmers to ensure the highest quality, sustainable sourcing, and competitive pricing.</p>
+    <div class="grid md:grid-cols-2 gap-6">
+      <img src="images/about-factory.jpg" alt="Factory" class="rounded-lg shadow-md" />
+      <img src="images/about-coffee.jpg" alt="Coffee Processing" class="rounded-lg shadow-md" />
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="py-16 bg-gray-100 px-8" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-center mb-10">Our Products</h2>
+    <div class="grid md:grid-cols-4 gap-6 max-w-6xl mx-auto">
+      <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">
+        <img src="images/cinnamon.jpg" alt="Cinnamon" class="mb-4 rounded" />
+        <h3 class="font-semibold">Cinnamon</h3>
+        <p class="text-sm text-gray-600">Premium Cassia Cinnamon, sun-dried, natural aroma.</p>
+      </div>
+      <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">
+        <img src="images/pepper.jpg" alt="Black Pepper" class="mb-4 rounded" />
+        <h3 class="font-semibold">Black Pepper</h3>
+        <p class="text-sm text-gray-600">High-grade black pepper with strong aroma and taste.</p>
+      </div>
+      <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">
+        <img src="images/nutmeg.jpg" alt="Nutmeg" class="mb-4 rounded" />
+        <h3 class="font-semibold">Nutmeg</h3>
+        <p class="text-sm text-gray-600">Whole nutmeg, carefully selected and processed.</p>
+      </div>
+      <div class="bg-white p-4 rounded-lg shadow hover:shadow-lg transition">
+        <img src="images/coffee-beans.jpg" alt="Coffee Beans" class="mb-4 rounded" />
+        <h3 class="font-semibold">Arabica & Robusta Coffee</h3>
+        <p class="text-sm text-gray-600">Specialty beans from Sumatra, Java, and Sulawesi.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section id="certifications" class="py-16 px-8 max-w-6xl mx-auto" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-center mb-8">Certifications</h2>
+    <div class="grid md:grid-cols-3 gap-6 text-center">
+      <div class="p-6 bg-white shadow rounded-lg">
+        <img src="images/halal-logo.png" alt="Halal Certification" class="h-16 mx-auto mb-4" />
+        <p>Halal Certification</p>
+      </div>
+      <div class="p-6 bg-white shadow rounded-lg">
+        <img src="images/iso-logo.png" alt="ISO" class="h-16 mx-auto mb-4" />
+        <p>ISO 9001: Quality Management</p>
+      </div>
+      <div class="p-6 bg-white shadow rounded-lg">
+        <img src="images/organic-logo.png" alt="Organic" class="h-16 mx-auto mb-4" />
+        <p>Organic Product Certification</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-16 bg-gray-100 px-8" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-center mb-10">What Our Clients Say</h2>
+    <div class="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+      <div class="bg-white p-6 rounded-lg shadow">
+        <p class="mb-4 italic">"The cinnamon quality is outstanding. Packaging and delivery always on time. Highly recommended!"</p>
+        <p class="font-semibold">— Importer, Germany</p>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow">
+        <p class="mb-4 italic">"Their coffee beans have a rich flavor profile. We have been sourcing from them for 3 years now."</p>
+        <p class="font-semibold">— Coffee Roaster, USA</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 px-8 max-w-4xl mx-auto" data-aos="fade-up">
+    <h2 class="text-3xl font-bold mb-6 text-center">Contact Us</h2>
+    <form id="contactForm" class="grid gap-4">
+      <input type="text" id="name" placeholder="Your Name" class="border p-3 rounded-lg" required />
+      <input type="email" id="email" placeholder="Your Email" class="border p-3 rounded-lg" required />
+      <textarea id="message" placeholder="Your Message" class="border p-3 rounded-lg" required></textarea>
+      <button type="submit" class="bg-green-600 text-white py-3 rounded-lg hover:bg-green-700 transition">Send via WhatsApp</button>
+    </form>
+    <p class="mt-6 text-center">Or email us: <a href="mailto:haerani@bumijawa.com" class="text-green-600 font-semibold">haerani@bumijawa.com</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white py-6 text-center">
+    <p>&copy; 2025 PT Bumi Jawa Indonesia. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init();
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      let name = document.getElementById('name').value;
+      let email = document.getElementById('email').value;
+      let message = document.getElementById('message').value;
+      let whatsappNumber = '+6288296421052';
+      let whatsappURL = `https://wa.me/${whatsappNumber}?text=Hello, my name is ${encodeURIComponent(name)} (%20${encodeURIComponent(email)}). ${encodeURIComponent(message)}`;
+      window.open(whatsappURL, '_blank');
+    });
+  </script>
+</body>
+</html>
